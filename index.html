@@ -153,9 +153,8 @@
     .hero-title .accent::after{content:'';position:absolute;bottom:4px;left:0;width:100%;height:8px;background:linear-gradient(90deg,rgba(37,99,235,0.2),rgba(56,189,248,0.2));border-radius:4px;z-index:-1;transform:skewX(-8deg)}
     .hero-description{font-size:1.1rem;color:var(--text-secondary);line-height:1.75;margin-bottom:40px;max-width:560px}
     @media(max-width:1024px){.hero-description{max-width:100%;margin-left:auto;margin-right:auto;font-size:1.05rem}}
-    .hero-ctas{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-    .hero-ctas .btn{min-width:240px;justify-content:center}
-    @media(max-width:1024px){.hero-ctas{align-items:center}}
+    .hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+    @media(max-width:1024px){.hero-ctas{justify-content:center}}
     .hero-scroll{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--text-secondary);font-size:12px;font-weight:500;animation:fadeUp 1s ease-out 1s both}
     .hero-scroll .mouse{width:20px;height:32px;border:2px solid var(--border);border-radius:12px;display:flex;justify-content:center;padding-top:6px}
     .hero-scroll .mouse-dot{width:4px;height:4px;background:var(--text-secondary);border-radius:50%;animation:scrollDown 1.5s infinite}
