@@ -151,10 +151,11 @@
     .hero-title{font-size:clamp(2.8rem,6vw,4.8rem);font-weight:900;line-height:1.05;letter-spacing:-0.03em;margin-bottom:24px;color:var(--text-primary)}
     .hero-title .accent{color:var(--primary);position:relative;display:inline-block}
     .hero-title .accent::after{content:'';position:absolute;bottom:4px;left:0;width:100%;height:8px;background:linear-gradient(90deg,rgba(37,99,235,0.2),rgba(56,189,248,0.2));border-radius:4px;z-index:-1;transform:skewX(-8deg)}
-    .hero-description{font-size:1.25rem;color:var(--text-secondary);line-height:1.7;margin-bottom:40px;max-width:520px;min-height:3.5em}
-    @media(max-width:1024px){.hero-description{max-width:100%;margin-left:auto;margin-right:auto}}
-    .hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
-    @media(max-width:1024px){.hero-ctas{justify-content:center}}
+    .hero-description{font-size:1.35rem;color:var(--text-secondary);line-height:1.8;margin-bottom:40px;max-width:560px}
+    @media(max-width:1024px){.hero-description{max-width:100%;margin-left:auto;margin-right:auto;font-size:1.2rem}}
+    .hero-ctas{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+    .hero-ctas .btn{min-width:240px;justify-content:center}
+    @media(max-width:1024px){.hero-ctas{align-items:center}}
     .hero-scroll{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--text-secondary);font-size:12px;font-weight:500;animation:fadeUp 1s ease-out 1s both}
     .hero-scroll .mouse{width:20px;height:32px;border:2px solid var(--border);border-radius:12px;display:flex;justify-content:center;padding-top:6px}
     .hero-scroll .mouse-dot{width:4px;height:4px;background:var(--text-secondary);border-radius:50%;animation:scrollDown 1.5s infinite}
